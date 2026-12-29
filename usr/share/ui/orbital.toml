@@ -8,3 +8,9 @@ window_max = "/ui/window_max.png"
 window_max_unfocused = "/ui/window_max_unfocused.png"
 window_close = "/ui/window_close.png"
 window_close_unfocused = "/ui/window_close_unfocused.png"
+
+# Grafit window titles, as 0xAARRGGBB: unfocused bar, focused bar, unfocused and focused text.
+bar_color = { data = 0xFF262C37 }
+bar_highlight_color = { data = 0xFF303846 }
+text_color = { data = 0xFFB2BBC9 }
+text_highlight_color = { data = 0xFFEEF1F6 }
