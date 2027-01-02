@@ -1,32 +1,34 @@
-# eos-orbdata
+<p align="center"><img src=".github/readme/banner.svg" alt="eos-orbdata: Icons and pictures of the desktop" width="100%"></p>
 
-**E-OS fork of [`redox-os/orbdata`](https://gitlab.redox-os.org/redox-os/orbdata).** Part of the [**E-OS**](https://github.com/Gh0s777tt/E-OS) ecosystem — a hardened, Crimson-branded downstream of [Redox OS](https://www.redox-os.org).
+![fork of: redox-os/orbdata](.github/readme/fork.svg) ![license: MIT](.github/readme/license.svg) ![branch: master](.github/readme/branch.svg)
 
-This repository is **Orbital data / assets** (icons, wallpapers, UI art).
+[**E-OS**](https://gitlab.com/E-ForgeDev/e-os) · [**Upstream**](https://gitlab.redox-os.org/redox-os/orbdata) · [**Polski**](README.pl.md)
 
-## E-OS changes vs upstream
+Wallpapers, icons and the login background.
 
-- E-OS **branding assets** — the crimson greeter background, login art, and diamond-E start icon.
+## Place in the system
 
-## How it's pinned
+```text
+eos-orbdata → eos-orbutils
+```
 
-The E-OS build pins this fork in [`recipes/gui/orbdata/recipe.toml`](https://github.com/Gh0s777tt/E-OS/blob/main/recipes/gui/orbdata/recipe.toml):
+## What we changed and why
 
-- branch **`master`** · rev **`27131a5326b4`**
-- up to date with upstream
+| Area | Change | Why |
+|---|---|---|
+| Look | The Grafit wallpaper, login background and colours | The system has one look |
 
-## Build standalone
+These are the main ones. Everything we added is in the [history of `master`](https://gitlab.com/E-ForgeDev/eos-orbdata/-/commits/master).
 
-This fork is normally built by the E-OS cookbook (`make CI=1 …` in the [main repo](https://github.com/Gh0s777tt/E-OS)). To build it on its own you need the Redox toolchain; see the main repo's [build guide](https://github.com/Gh0s777tt/E-OS/blob/main/docs/building.md).
+## Build
 
-## Hosting
+The main repository builds it as part of the system, from [`recipes/gui/orbdata/recipe.toml`](https://gitlab.com/E-ForgeDev/e-os/-/blob/main/recipes/gui/orbdata/recipe.toml):
 
-**GitLab (source of truth):** https://gitlab.com/e-os/eos-orbdata  
-**GitHub (read-only mirror):** https://github.com/Gh0s777tt/eos-orbdata
-
-## License
-
-MIT (inherited from upstream Redox). The E-OS project as a whole is AGPL-3.0; see the [main repo](https://github.com/Gh0s777tt/E-OS/blob/main/LICENSE).
+```sh
+git clone https://gitlab.com/E-ForgeDev/e-os.git && cd e-os
+bash scripts/eos-build.sh x86_64
+```
 
 ---
-[E-OS main repo](https://github.com/Gh0s777tt/E-OS) · [Docs](https://github.com/Gh0s777tt/E-OS/tree/main/docs) · [Upstream](https://gitlab.redox-os.org/redox-os/orbdata)
+
+[Report a vulnerability](https://gitlab.com/E-ForgeDev/e-os/-/blob/main/SECURITY.md) · MIT, as upstream · Developed on GitLab, copied to GitHub
